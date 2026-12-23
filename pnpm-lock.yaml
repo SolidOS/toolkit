@@ -70,8 +70,8 @@ importers:
         specifier: dev
         version: 3.1.2-1
       rdflib:
-        specifier: ^2.3.6
-        version: 2.3.9
+        specifier: ^2.4.3-0
+        version: 2.4.3-0
       solid-logic:
         specifier: dev
         version: 4.0.8-1
@@ -2308,8 +2308,8 @@ packages:
     resolution: {integrity: sha512-g8OUrgMXAR9ys/ZuJVfBr05sPPoMA7nHIVs8VEvg9QwM5W4GR2qSFEEHjsyHF1eWlBaf8Ev40WNjQFQ+nJTO3w==}
     engines: {node: '>=18'}
 
-  rdflib@2.3.9:
-    resolution: {integrity: sha512-6HnEQ22QzgqPW2/R8y5IaeQoXnho6U+ovU1q/ZF556zEnSK4buwhw8/CDdRDwIHZQh5+PAncQxUhluO3JmguJQ==}
+  rdflib@2.4.3-0:
+    resolution: {integrity: sha512-eFve4P9vIwl3lnTqMW4qd6ztvRRjqycWcnHDs/IxobX0nRWMNUaJxoV7Zs58PDSPoVlQN1GhPtyJmp5CgCp3DA==}
 
   rdflib@2.4.0:
     resolution: {integrity: sha512-DPBFlnkA7lWgskbgyPsRxHE5S/9Ni5KHNgwzrq8CucG+TBxEHTGRSeMKjWhZlZhBhmQFu0YQGjOYyrzmkX/gwg==}
@@ -4788,7 +4788,7 @@ snapshots:
     dependencies:
       setimmediate: 1.0.5
 
-  rdflib@2.3.9:
+  rdflib@2.4.3-0:
     dependencies:
       '@babel/runtime': 7.29.7
       '@frogcat/ttl2jsonld': 0.0.10
